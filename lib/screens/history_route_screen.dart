@@ -2440,7 +2440,7 @@ class _HistoryRouteScreenState extends State<HistoryRouteScreen> with TickerProv
 
     StringBuffer gpx = StringBuffer();
     gpx.writeln('<?xml version="1.0" encoding="UTF-8"?>');
-    gpx.writeln('<gpx version="1.1" creator="Trabcdefg" xmlns="http://www.topografix.com/GPX/1/1">');
+    gpx.writeln('<gpx version="1.1" creator="WaiYan Bros" xmlns="http://www.topografix.com/GPX/1/1">');
     gpx.writeln('  <trk>');
     gpx.writeln('    <name>$deviceName - $date</name>');
     gpx.writeln('    <trkseg>');

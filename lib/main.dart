@@ -260,7 +260,7 @@ class TraccarApp extends StatelessWidget {
         builder: (context, themeProvider, settingsProvider, child) {
           return GetMaterialApp(
             debugShowCheckedModeBanner: false,
-            title: 'Trabcdefg',
+            title: 'WaiYan Bros',
             scaffoldMessengerKey: FeedbackService.messengerKey,
             theme: themeProvider.getTheme(Brightness.light),
             darkTheme: themeProvider.getTheme(Brightness.dark),
